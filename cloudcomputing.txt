@@ -1,0 +1,36 @@
+[200~1.Explain cloud computing
+Cloud computing is the delivery of computing services such as compute, processing power, storage, networking, database, security and analytics over the internet. The core idea is to rent your computing requirement from a cloud provider (Digital Ocean, AWS, Microsoft Azure, GCP etc.) and pay for only what is used/deployed.
+
+2.How does cloud computing differ from on-premises environment
+FeatureCloud ComputingOn-Premises Infrastructure
+OwnershipOwned and managed by a cloud provider (e.g. AWS, Azure)Fully owned and managed by the organization
+Cost ModelPay-as-you-go / subscription-basedHigh upfront capital expense (CapEx) + ongoing OpEx
+ScalabilityEasily scalable (up/down in minutes)Limited by hardware; scaling requires purchase/setup
+MaintenanceHandled by cloud providerHandled by internal IT team
+Deployment SpeedFast – minutes to deploy servicesSlower – procurement, installation, setup required
+AccessAccessible via internet from anywhereUsually limited to corporate network or VPN
+SecurityShared responsibility; cloud provider + userFully user responsibility (hardware, software, etc.)
+CustomizationLimited to provider's tools and servicesFull customization possible
+Disaster RecoveryBuilt-in options (e.g. backup, replication)Requires in-house setup and cost
+ComplianceMust check provider’s certificationsFull control over compliance enforcement
+
+3.List advantages of on premises infrastructure over public cloud
+✅ Cloud Advantages
+•No need for physical data centers
+•Flexible and scalable
+•Faster to deploy new services
+•Lower barrier to entry for small businesses
+❌ Cloud Challenges
+•Less control over hardware
+•Potential for vendor lock-in
+•Requires strong security governance
+________________________________________
+✅ On-Prem Advantages
+•Full control over infrastructure
+•Can be more secure if properly maintained
+•Better for legacy or specialized systems
+❌ On-Prem Challenges
+•High upfront cost
+•Complex maintenance and updates
+•Slow to scale or adapt
+~
